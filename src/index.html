@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="UTF-8">
@@ -10,8 +10,35 @@
 
 <body>
   <main>
-    <h1>Vanilla JavaScript App</h1>
+    <h1>Bienvenidos a mi primera web en AWS</h1>
+    <p><strong>Alumna:</strong> Yuli Luciana Tello Pacheco</p>
+    <p><strong>Código:</strong> U21320659</p>
+    <p><strong>Carrera:</strong> Ingeniería de Sistemas e Informática - UTP</p>
+    <p>Sitio estático publicado con <strong>AWS Amplify Hosting</strong> desde GitHub.</p>
+
+    <h2>Formulario de contacto</h2>
+    <form id="formulario">
+      <label for="nombre">Nombre:</label><br>
+      <input type="text" id="nombre" required><br><br>
+
+      <label for="mensaje">Mensaje:</label><br>
+      <textarea id="mensaje" rows="3" required></textarea><br><br>
+
+      <button type="submit">Enviar</button>
+    </form>
+
+    <p id="respuesta"></p>
   </main>
+
+  <script>
+    document.getElementById("formulario").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const nombre = document.getElementById("nombre").value;
+      document.getElementById("respuesta").textContent =
+        "¡Gracias, " + nombre + "! Tu mensaje fue recibido (demo, no se envía a ningún servidor).";
+      this.reset();
+    });
+  </script>
 </body>
 
 </html>
