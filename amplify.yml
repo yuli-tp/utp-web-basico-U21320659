@@ -1,0 +1,14 @@
+version: 1
+applications:
+  - appRoot: src
+    frontend:
+      phases:
+        build:
+          commands:
+            - echo "Sitio estatico, sin compilacion"
+      artifacts:
+        baseDirectory: .
+        files:
+          - '**/*'
+      cache:
+        paths: []
