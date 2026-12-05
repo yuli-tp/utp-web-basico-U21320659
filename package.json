@@ -2,7 +2,7 @@
   "name": "vanilla-basic",
   "version": "1.0.0",
   "scripts": { 
-        "build": "node -e \"require('fs').cpSync('src','dist',{recursive:true})\"",
+    "build": "node -e \"const fs=require('fs');fs.cpSync('src','dist',{recursive:true});fs.cpSync('dist','src/dist',{recursive:true})\"",
     "start": "sirv ./src public --cors --single --no-clear --port 8000"
   }
 }
